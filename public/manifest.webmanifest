@@ -1,0 +1,13 @@
+{
+  "name": "Dynamis Lanzadores",
+  "short_name": "Lanzadores",
+  "description": "Programa de aceleración para construir tu agencia digital hasta US$200.000 al año.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCFBF7",
+  "theme_color": "#06080B",
+  "lang": "es",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,54 @@
+---
+import Asterisk from './Asterisk.astro';
+---
+
+<section class="section section-with-notch" id="problema" aria-labelledby="problema-title">
+  <div class="section-notch" aria-hidden="true">
+    <svg viewBox="0 0 100 10" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M 0 0 L 12 0 Q 16 0 16 2.5 L 16 7.5 Q 16 10 20 10 L 80 10 Q 84 10 84 7.5 L 84 2.5 Q 84 0 88 0 L 100 0 L 100 10 L 0 10 Z"
+        fill="#FCFBF7"
+      />
+    </svg>
+  </div>
+  <div class="container">
+    <header class="section-header">
+      <Asterisk />
+      <h2 id="problema-title">El problema real</h2>
+    </header>
+
+    <div class="problema-layout">
+      <div class="problema-rows">
+        <div class="problema-grid">
+          <div class="problema-num">
+            <span class="num">01 ·</span>
+            <span class="title">La mayoría en el digital gana dinero.</span>
+            <span class="sub">Pero pocos construyen negocio</span>
+          </div>
+          <div class="problema-tags">
+            <span class="problema-tag">TRABAJAN<br />POR COMISIÓN.</span>
+            <span class="problema-tag">TRABAJAN<br />POR CLIENTE.</span>
+            <span class="problema-tag">TRABAJAN<br />POR VOLUMEN.</span>
+          </div>
+        </div>
+
+        <div class="problema-grid">
+          <div class="problema-num">
+            <span class="num">02 ·</span>
+            <span class="title">Y cuando el volumen baja…</span>
+            <span class="sub">todo se tambalea.</span>
+          </div>
+          <div class="problema-tags">
+            <span class="problema-tag">NO HAY<br />SISTEMA.</span>
+            <span class="problema-tag">NO HAY<br />PREVISIBILIDAD.</span>
+            <span class="problema-tag">NO HAY ESTRUCTURA<br />REPLICABLE.</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="problema-conclusion">
+        <p>Y sin estructura,<br /><em>no hay escala real.</em></p>
+      </aside>
+    </div>
+  </div>
+</section>
